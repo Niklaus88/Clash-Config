@@ -60,6 +60,7 @@
 * IPPure：[https://ippure.com](https://ippure.com)
 * BrowserLeaks：[https://browserleaks.com/dns](https://browserleaks.com/dns)
 * IPLeak：[https://ipleak.net](https://ipleak.net)
+* VPN Leak Guard（Chrome 扩展，开源 MIT）：[Chrome 应用商店](https://chromewebstore.google.com/detail/dlpikagegmmcphbaalmcedldgpnononn) · [源码](https://github.com/ricco020/vpn-leak-guard)，在浏览器内一键检测公网 IP、WebRTC 与 DNS 泄露，适合开启 TUN 模式后复查浏览器端是否仍暴露本地 IP
 
 > 💡 提示：
 > 
